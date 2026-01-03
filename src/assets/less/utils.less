@@ -1,0 +1,80 @@
+// 引入变量
+@import "./variables.less";
+
+// 弹性布局
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.flex-row { flex-direction: row; }
+.flex-wrap { flex-wrap: wrap; }
+.justify-start { justify-content: flex-start; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+.align-start { align-items: flex-start; }
+.align-center { align-items: center; }
+.align-end { align-items: flex-end; }
+.align-stretch { align-items: stretch; }
+.flex-1 { flex: 1; }
+.flex-auto { flex: auto; }
+
+// 间距（margin/padding）
+.m-xs { margin: @gap-xs; }
+.m-sm { margin: @gap-sm; }
+.m-md { margin: @gap-md; }
+.mt-md { margin-top: @gap-md; }
+.mb-md { margin-bottom: @gap-md; }
+.ml-md { margin-left: @gap-md; }
+.mr-md { margin-right: @gap-md; }
+
+.p-xs { padding: @gap-xs; }
+.p-sm { padding: @gap-sm; }
+.p-md { padding: @gap-md; }
+.pt-md { padding-top: @gap-md; }
+.pb-md { padding-bottom: @gap-md; }
+.pl-md { padding-left: @gap-md; }
+.pr-md { padding-right: @gap-md; }
+
+// 文本样式
+.text-xs { font-size: @font-size-xs; }
+.text-sm { font-size: @font-size-sm; }
+.text-md { font-size: @font-size-md; }
+.text-lg { font-size: @font-size-lg; }
+.text-xl { font-size: @font-size-xl; }
+.text-primary { color: @text-primary; }
+.text-secondary { color: @text-secondary; }
+.text-primary-color { color: @primary; }
+.text-success { color: @success; }
+.text-warning { color: @warning; }
+.text-error { color: @error; }
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.font-bold { font-weight: @font-weight-bold; }
+.font-medium { font-weight: @font-weight-medium; }
+
+// 背景
+.bg-primary { background-color: @bg-primary; }
+.bg-secondary { background-color: @bg-secondary; }
+.bg-tertiary { background-color: @bg-tertiary; }
+.bg-primary-color { background-color: @primary; }
+
+// 边框/圆角
+.border { border: @border; }
+.border-radius-sm { border-radius: @radius-sm; }
+.border-radius-md { border-radius: @radius-md; }
+.border-radius-lg { border-radius: @radius-lg; }
+.border-radius-full { border-radius: @radius-full; }
+
+// 阴影
+.shadow-sm { box-shadow: @shadow-sm; }
+.shadow-md { box-shadow: @shadow-md; }
+.shadow-lg { box-shadow: @shadow-lg; }
+
+// 显示/隐藏
+.hide { display: none !important; }
+.show { display: block !important; }
+.invisible { visibility: hidden; }
+
+// 过渡
+.transition { transition: @transition-default; }
